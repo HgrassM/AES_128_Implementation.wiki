@@ -1,4 +1,4 @@
-# **Sumário das Funções**
+# **Funções de Criptografia**
 
 O AES-128 é um algoritmo simétrico de criptografia de bloco que opera em blocos de 128 bits, e consiste em quatro operações principais que são aplicadas iterativamente em 10 rodadas. As operações são:
   
