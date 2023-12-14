@@ -12,5 +12,5 @@
 
 - O algoritmo em questão realiza o processo criptográfico utilizando um pequeno conjunto de funções em vários passos iterativos. Com isso, a linguagem Rust facilita o desenvolvimento do programa ao permitir a criação de módulos, que são subprogramas que podem ser importados para outros programas de uma maneira simples e conveniente. Assim, a implementação das funções e dos passos iterativos em questão podem ser implementadas em módulos e incorporadas ao programa principal, onde é realizado o processo de criptografia.
 
-- O sistema de tipos em Rust permite especificar o tamanho do bloco de memória de uma variável de tipo numérica ao ser definida. Dessa forma, o programador possui uma enorme facilidade em trabalhar com dados brutos durante a elaboração de um programa em Rust.
+- O sistema de tipos da linguagem Rust permite especificar o tamanho do bloco de memória de uma variável de tipo numérica ao ser definida. Dessa forma, o programador possui uma enorme facilidade em trabalhar com dados brutos durante a elaboração de um programa em Rust, pois pode organizá-los em variáveis ou estruturas de dados da maneira que achar mais conveniente.
 
