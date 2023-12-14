@@ -6,5 +6,7 @@
 
 - Rust foi a linguagem de programação escolhida para a realização desse projeto, pois apresenta segurança de memória devido aos os conceitos conhecidos como "Ownership" e "Borrowing", usados na implementação dessa linguagem. Dessa forma, o programa desenvolvido nesse projeto se torna menos vulnerável à ataques que tentem explorar pontos fracos em seu código para contornar a criptografia. 
 
+- O algoritmo AES-128 produz uma cifra de bloco, ou seja, ele utiliza uma chave de 16 bytes (128 bits) para criptografar um bloco de 16 bytes (128 bits) de memória. Dessa forma, para um arquivo ser criptografado, seus dados devem ser extraídos e divididos em vários blocos de 16 bytes (128 bits) para serem criptografados e posteriormente unidos em um arquivo que compõe os dados criptografados.
+
 
 
