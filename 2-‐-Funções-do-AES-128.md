@@ -14,7 +14,7 @@ O AES-128 é um algoritmo simétrico de criptografia de bloco que opera em bloco
 - **AddRoundKey**:
 	Cada byte do estado é combinado com um byte correspondente da chave de round usando a operação XOR.
 
-- Essas quatro operações (SubBytes, ShiftRows, MixColumns e AddRoundKey) são aplicadas de forma iterativa em cada rodada, exceto na última rodada. O último round do AES é projetado de maneira diferente para otimizar a eficiência da descriptografia, simplificando o processo e economizando recursos computacionais. A operação MixColumns não é necessária no último round porque a difusão horizontal já foi alcançada nas rodadas anteriores, e sua omissão simplifica a implementação e acelera a descriptografia. Essas operações proporcionam confusão e difusão necessárias para garantir a segurança e a resistência do AES a ataques criptoanalíticos.
+ Essas quatro operações (SubBytes, ShiftRows, MixColumns e AddRoundKey) são aplicadas de forma iterativa em cada rodada, exceto na última rodada. O último round do AES é projetado de maneira diferente para otimizar a eficiência da descriptografia, simplificando o processo e economizando recursos computacionais. A operação MixColumns não é necessária no último round porque a difusão horizontal já foi alcançada nas rodadas anteriores, e sua omissão simplifica a implementação e acelera a descriptografia. Essas operações proporcionam confusão e difusão necessárias para garantir a segurança e a resistência do AES a ataques criptoanalíticos.
 
 ![all 4 steps](https://github.com/HgrassM/AES_128_Implementation/assets/102628611/31534957-578a-4606-b106-2213e5ef340d)
 
@@ -56,7 +56,7 @@ O AES-128 é um algoritmo simétrico de criptografia de bloco que opera em bloco
 
 ![mix columns](https://github.com/HgrassM/AES_128_Implementation/assets/102628611/75e82f48-d98f-4699-830c-5fe86ae37f61)
 
-## **AddRoundKye
+## **AddRoundKye**
 
 - A operação AddRoundKey é uma operação de chave que ocorre em cada rodada do AES. Ela consiste na operação de ou exclusivo (XOR) entre cada byte do estado e o byte correspondente da chave de round.
 
