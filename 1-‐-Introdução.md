@@ -1,4 +1,4 @@
-# **Implementação do Algoritmo AES-128 em Rust**
+# **Algoritmo AES-128**
 
 - Este projeto tem como objetivo implementar o algoritmo de criptografia avançado (AES) com uma chave de tamanho 128 bits. Esta implementação visa garantir a segurança de dados sensíveis dos usuários para armazenamento.
 
