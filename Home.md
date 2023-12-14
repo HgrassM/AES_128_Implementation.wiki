@@ -1,0 +1,10 @@
+# **Introdução à Implementação do algoritmo AES-128 em Rust**
+
+- Este projeto tem como objetivo implementar o algoritmo de criptografia avançado (AES) com uma chave de tamanho 128 bits. Esta implementação visa garantir a segurança de dados sensíveis dos usuários para armazenamento.
+
+- Criptografia é uma prática que visa proteger dados sensíveis por meio da aplicação de algoritmos matemáticos. O método AES é um desses algoritmos, e é muito conhecido por sua eficiência e robustez na proteção de informações, sendo utilizada em grandes empresas de tecnologia como a Google, Microsoft, Amazon e etc. Provando assim a sua eficiência no cenário mundial de segurança.
+
+- Rust foi a linguagem de programação escolhida para a realização desse projeto, pois apresenta segurança de memória devido aos os conceitos conhecidos como "Ownership" e "Borrowing", usados na implementação dessa linguagem. Dessa forma, o programa desenvolvido nesse projeto se torna menos vulnerável à ataques que tentem explorar pontos fracos em seu código para contornar a criptografia. 
+
+
+
